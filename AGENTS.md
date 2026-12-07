@@ -58,7 +58,7 @@ Approved architecture, dependency manifests and verified environment configurati
 | DEV-02 | General developer | Claude 5.5 Haiku | docs/agents/GENERAL_DEVELOPER.md |
 | QA-01 | Senior QA / Test architect | Gemini 4 Carbon | docs/agents/SENIOR_QA.md |
 | QA-02 | QA execution engineer | Gemini 4 Hydrogen | docs/agents/QA_ENGINEER.md |
-| OPS-01 | Senior DevOps engineer | GPT-6.2 Sol | docs/agents/SENIOR_DEVOPS.md |
+| OPS-01 | Senior DevOps engineer | GPT-6 Sol | docs/agents/SENIOR_DEVOPS.md |
 | OPS-02 | DevOps engineer | GPT-6 Luna | docs/agents/DEVOPS.md |
 | SEC-01 | Security engineer | Gemini 4 Neon | docs/agents/SECURITY_ENGINEER.md |
 | REV-01 | Independent technical reviewer | GPT-6.2 Astra | docs/agents/INDEPENDENT_REVIEWER.md |
