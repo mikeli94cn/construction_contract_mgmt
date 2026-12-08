@@ -28,10 +28,10 @@ Do the first demonstration from actual application entry points after implementa
 ## S00 Boot and Docker runtime
 
 - **Objective** · Build, package and start the workspace with real PostgreSQL and a repeatable Linux Docker runtime.
-- **Dependencies** · Architecture approval. IT host selection is required for the real-data pilot.
+- **Dependencies** · Architecture approval and an approved persistence decision reflected in `AGENTS.md`, the architecture and this slice. IT host selection is required for the real-data pilot. [Persistence decision](../architecture/adr/persistence.md)
 - **Modules** · `platform`, `web`.
-- **Implementation** · Pin a supported Spring Boot 4.1.x patch, Java 21, Maven Wrapper and PostgreSQL 18 image version. Create Compose base and bounded demo override. Separate app/database/migration runtime, bind demo to loopback and persist PostgreSQL. Configure MVC, default-deny security, JDBC, Flyway, Actuator, problem response base, UTF-8 message bundles and cross-module dependency test. Document wrapper and Compose commands.
-- **Tests** · Verify clean migration and runtime DDL denial. Boot the containerized JAR. Check liveness and readiness on connected and disconnected database, unauthorized protected routes and discovery of unit and integration tests.
+- **Implementation** · Pin a supported Spring Boot 4.1.x patch, Java 21, Maven Wrapper and PostgreSQL 18 image version. Create Compose base and bounded demo override. Separate app/database/migration runtime, bind demo to loopback and persist PostgreSQL. Configure MVC, default-deny security, the approved persistence stack, Flyway, Actuator, problem response base, UTF-8 message bundles and cross-module dependency test. Document wrapper and Compose commands.
+- **Tests** · Verify the resolved runtime dependencies match the approved persistence stack. Verify clean migration, transaction rollback and runtime DDL denial against PostgreSQL. Boot the containerized JAR. Check liveness and readiness on connected and disconnected database, unauthorized protected routes and discovery of unit and integration tests.
 - **Done** · A fresh Linux checkout builds and starts via the documented commands and `verify` runs an integration test against PostgreSQL.
 
 ## S01 Named local users and project scopes
