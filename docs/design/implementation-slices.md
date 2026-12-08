@@ -2,7 +2,7 @@
 
 **Version 0.2 · Complete for architecture review**
 
-Use this handoff with the [architecture](../architecture.md), [data model](../data-model.md), [API contracts](api-contracts.md) and [decisions](../architecture-decisions.md). The runnable first demonstration combines S00–S02. It needs only synthetic accounts and records. Actual authority assignments, governing terms and regional data-handling approvals enter at the production gates. The architecture phase ends before code changes. [First-slice brief](../requirements/construction-contract-management-first-slice-brief.md)
+Use this handoff with the [architecture](../architecture/architecture.md), [data model](data-model.md), [API contracts](api-contracts.md) and [decisions](../architecture/adr/architecture-decisions.md). The runnable first demonstration combines S00–S02. It needs only synthetic accounts and records. Actual authority assignments, governing terms and regional data-handling approvals enter at the production gates. The architecture phase ends before code changes. [First-slice brief](../requirements/construction-contract-management-first-slice-brief.md)
 
 ## Common implementation and verification
 

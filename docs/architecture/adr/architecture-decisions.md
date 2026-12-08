@@ -2,7 +2,7 @@
 
 **Version 0.2 · Complete for architecture review**
 
-The design uses the confirmed scope and delegated MVP defaults in requirements v0.2. Use synthetic data for the first demonstration. Actual authorities, governing agreements, workflow owners, hosting and retention are live-pilot inputs. [Requirements decisions](requirements/construction-contract-management-prd.md#decisions-and-mvp-defaults) · [First-slice brief](requirements/construction-contract-management-first-slice-brief.md)
+The design uses the confirmed scope and delegated MVP defaults in requirements v0.2. Use synthetic data for the first demonstration. Actual authorities, governing agreements, workflow owners, hosting and retention are live-pilot inputs. [Requirements decisions](../../requirements/construction-contract-management-prd.md#decisions-and-mvp-defaults) · [First-slice brief](../../requirements/construction-contract-management-first-slice-brief.md)
 
 ## Baseline decisions and verification
 
@@ -40,4 +40,4 @@ The design uses the confirmed scope and delegated MVP defaults in requirements v
 | Live workflow | Signed authority policies, real named users, representative contracts and region approval. Record authority and business verification under D01–D11. | Production inputs pending |
 | Pilot release | Approved hosting and data-handling arrangements, restored backup, reconciled pilot data, and signed business acceptance. | Pending pilot verification |
 
-For production decisions record the agreed policy or document reference, named approver, date and any deferred scope impact. Maintain the approved requirement and acceptance evidence alongside the release. Conditional F11–F13 are implemented only if commissioned with a specific contract, permissions and acceptance cases. F14–F19 remain future candidates. [Feature priorities](requirements/construction-contract-management-prioritized-features.md)
+For production decisions record the agreed policy or document reference, named approver, date and any deferred scope impact. Maintain the approved requirement and acceptance evidence alongside the release. Conditional F11–F13 are implemented only if commissioned with a specific contract, permissions and acceptance cases. F14–F19 remain future candidates. [Feature priorities](../../requirements/construction-contract-management-prioritized-features.md)

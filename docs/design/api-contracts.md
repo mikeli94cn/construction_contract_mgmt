@@ -2,7 +2,7 @@
 
 **Version 0.2 · Complete for architecture review**
 
-The JSON interface is same-origin under `/api/v1`. Workspace pages use the same command and query facades, with ordinary HTML form posts and 303 redirects on success. Default workspace language on nonproject pages is `en-US`. For project pages use the region default until the user chooses a session locale. For a localized form submit, use the locale of the form the user submitted when parsing amounts. Implement each row with the corresponding slice in [Implementation slices](implementation-slices.md). Authorization, transitions and business assumptions come from the [architecture](../architecture.md), [data model](../data-model.md) and [approval register](../architecture-decisions.md).
+The JSON interface is same-origin under `/api/v1`. Workspace pages use the same command and query facades, with ordinary HTML form posts and 303 redirects on success. Default workspace language on nonproject pages is `en-US`. For project pages use the region default until the user chooses a session locale. For a localized form submit, use the locale of the form the user submitted when parsing amounts. Implement each row with the corresponding slice in [Implementation slices](implementation-slices.md). Authorization, transitions and business assumptions come from the [architecture](../architecture/architecture.md), [data model](data-model.md) and [approval register](../architecture/adr/architecture-decisions.md).
 
 ## Transport and errors
 

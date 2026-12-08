@@ -2,7 +2,7 @@
 
 **Version 0.2 · Complete for architecture review**
 
-This is the schema specification for future Flyway migrations. The state rules and constraints below implement the design decisions in the [approval register](architecture-decisions.md). Add columns, constraints and foreign keys when both participating tables exist. For example, add the audit contract FK in S02, the variation document FKs in S06, and the client approval table in S07. Apply migrations in [slice order](design/implementation-slices.md).
+This is the schema specification for future Flyway migrations. The state rules and constraints below implement the design decisions in the [approval register](../architecture/adr/architecture-decisions.md). Add columns, constraints and foreign keys when both participating tables exist. For example, add the audit contract FK in S02, the variation document FKs in S06, and the client approval table in S07. Apply migrations in [slice order](implementation-slices.md).
 
 ## Storage conventions
 
@@ -56,7 +56,7 @@ Each root has a composite FK from `(id,current_rev)` to its own revision table, 
 
 Internal review snapshots policy ID, routed amount and tier. Resolve the project's roster for that tier. Record the primary assignee only if active, scoped and independent. If policy or roster is missing, reject submission atomically. A configured but ineligible primary leaves the review pending and unassigned. A pending review allows only an authorized same-tier reassignment or one final outcome. When the primary is already inactive, out of scope or the submitter at submission, record the specific assignment reason in `REVIEW_SUBMITTED` audit details. For decisions use `WHERE outcome = 'PENDING'`, verify one-row results and reject updates to a final review with a database trigger. Record reassignment with old/new assignee and reason. Store the routing snapshot even when thresholds or roster memberships change.
 
-Compute current value as the executed baseline plus the sum of exact revision deltas joined via `client_approval`. Keep pending changes separate. The contract currency and tax basis are inherited invariants from execution. Reporting groups by currency and tax basis. [SRS FR07](requirements/construction-contract-management-srs.md)
+Compute current value as the executed baseline plus the sum of exact revision deltas joined via `client_approval`. Keep pending changes separate. The contract currency and tax basis are inherited invariants from execution. Reporting groups by currency and tax basis. [SRS FR07](../requirements/construction-contract-management-srs.md)
 
 ### Obligations, payments and history
 
