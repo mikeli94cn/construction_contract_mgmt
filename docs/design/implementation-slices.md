@@ -136,11 +136,18 @@ Do the first demonstration from actual application entry points after implementa
 ## S12 Linux pilot data and release verification
 
 - **Objective** · Prove operation, recovery, localization and business acceptance on the approved Linux Docker host. F09, F20, FR12, FR14 and NFR01–NFR09.
-- **Dependencies** · S00–S11. Confirm all applicable live inputs under D01–D14 before using real records. Commission any necessary P1 work separately.
+- **Dependencies** · S00–S11. Confirm all applicable live inputs under D01–D14 before using real records. Complete the signed D09 decision and same-project commercial access tests using synthetic data before entering, importing, uploading or restoring any real contract data. Commission any necessary P1 work separately.
 - **Modules** · All MVP modules and deployment configuration.
 - **Implementation** · Set up named staff, signed authority policies, private ingress, scanner, alerting and daily encrypted backups in the authorized locations. Reconcile each approved source item as loaded, failed, accepted duplicate or intentionally excluded with reason and owner. Use verified signed intake when applicable. Record browser, performance, recovery and operational evidence. Keep the requirements package and business acceptance record with the release.
 - **Tests** · Rehearse all journeys with representative project data per region. Run full allow/deny matrix, separate search/detail loads, keyboard and language checks on Chrome and Edge, isolated restore, and support alert routing. Verify restored signed-file hashes, audit and source counts against the recovery point. Measure the agreed two-week pilot availability window.
 - **Done** · All agreed functional and nonfunctional checks pass, source inventory reconciles and the named business owner records the release decision with any accepted residual defects.
+
+### Same-project commercial access acceptance
+
+Use the signed D09 matrix to set expected results. In one project, give two test users different business roles, including `PROJECT_STAFF`, and seed contracts with distinct synthetic original and current values, variation deltas and evidence. Include a record subject to each approved sensitivity exception. Use a separate unassigned project to verify cross-project isolation. [D09 sign-off](../architecture/adr/architecture-decisions.md#d09-commercial-visibility-sign-off)
+
+- Verify the `PROJECT_STAFF` user can see exactly the amounts allowed by the signed policy and compare with a role authorized for the full record where that role exists. Repeat for each role and applicable exception. Test allowed and denied access through register, detail, direct API calls, evidence downloads, history, reports and any approved exports.
+- Where the policy restricts records or amounts, verify they cannot be recovered through nested fields, evidence metadata or bytes, counts, totals, filters, sorting or a prior command receipt. After revoking a relevant grant, repeat direct retrieval and replay. Record the signed policy reference and expected and actual results before releasing the real-data gate.
 
 ## Release acceptance and traceability
 
@@ -151,7 +158,7 @@ Do the first demonstration from actual application entry points after implementa
 | FR07–FR10 | S06–S11. Currency and tax matching, applied value, obligations, scoped reports and closure acknowledgement. |
 | FR11–FR14 | S01, S04, S07–S12 and FD04. Governed event reconstruction, all source rows reconciled, payment source evidence and localized journeys. |
 | EX01–EX10 | Run missing/future execution (S05), legacy duplicate (S02/S12), self approval and stale/racing reviewers (S04), revoked download (S03), recorded variations (S07), interruption (S03/S04/S07), closure (S11), payment mismatch (S09) and retained evidence (S11/S12). |
-| NFR01–NFR02 | All scoped role/permission cases pass and atomic retry/failure tests produce one accepted effect or zero on failure. |
+| NFR01–NFR02 | Cross-project isolation and the signed D09 same-project matrix pass independently. Atomic retry and failure tests produce one accepted effect or zero on failure. |
 | NFR03 | Measure search and detail separately at 1,000 contracts and 10 concurrent active users. p95 target ≤ 2 seconds for each, excluding document transfer. |
 | NFR04 | Daily backup, RPO ≤ 24 hours and RTO ≤ 4 hours. Time the restore and reconcile scoped data, exact files, history and credentials. |
 | NFR05 | At least four of five representative users complete assigned tasks unaided. Check keyboard, labels, focus and localized error recovery. |

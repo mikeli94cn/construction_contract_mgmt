@@ -16,7 +16,7 @@ The design uses the confirmed scope and delegated MVP defaults in requirements v
 | D06 | Apply exact internally reviewed delta after recording accepted owner or client evidence. Record approved date separately. Use approved revised date for time impact. | Commercial Manager confirms allowed proof, authorized signers and any corrective or backdated treatment. |
 | D07 | USD, CNY or SAR, two decimals, one explicit tax basis per contract. Group totals by currency and keep tax bases distinct. | Finance reconciles baseline and change examples in all three currencies and confirms the source tax basis. |
 | D08 | Record an explicit due date from source clause or approved instruction. Overdue begins on the next local day. Track reason for date/owner change. | Validate actual due dates, evidence requirements and holiday adjustments against contract terms. |
-| D09 | Named local users, project-scoped grants, separate system administration and approval authority. Commercial Manager appoints ordinary scoped roles. | Confirm roster, segregation, auditor project coverage and access owner for each project. |
+| D09 | Named local users, project-scoped grants, separate system administration and approval authority. Commercial Manager appoints ordinary scoped roles. Common commercial visibility is a synthetic-data default. | Confirm roster, segregation, auditor project coverage, access owner for each project and same-project commercial visibility. |
 | D10 | Verified manual entry, project-unique reference and signed legacy provenance recorded separately from approvals. | Business supplies verified source inventory, signed originals, provenance and duplicate resolution. |
 | D11 | Commercial Manager closes when variations and obligations are resolved. Open payment references require acknowledgement. Reopen with reason. Retain closed evidence, audit and recorded holds. | Records and legal owners approve retention, hold and regional evidence access policy. Automated disposal is deferred. |
 | D12 | Linux Docker, private browser access, named local accounts and manual evidence exchange. | IT approves host, ingress, DNS, enrollment, scanner and backup operations. |
@@ -37,7 +37,14 @@ The design uses the confirmed scope and delegated MVP defaults in requirements v
 |---|---|---|
 | Architecture and coding | Review this package and authorize the synthetic S00–S02 demonstration. | Awaiting architecture approval |
 | Synthetic demonstration | Record the five brief checks and verify localized register and project isolation on Linux Docker. | Pending implementation |
+| First use of real data | Signed D09 same-project visibility decision and passing acceptance evidence for the approved policy. Complete before entering, importing, uploading or restoring any real contract data. | Pending business sign-off and verification |
 | Live workflow | Signed authority policies, real named users, representative contracts and region approval. Record authority and business verification under D01–D11. | Production inputs pending |
 | Pilot release | Approved hosting and data-handling arrangements, restored backup, reconciled pilot data, and signed business acceptance. | Pending pilot verification |
 
 For production decisions record the agreed policy or document reference, named approver, date and any deferred scope impact. Maintain the approved requirement and acceptance evidence alongside the release. Conditional F11–F13 are implemented only if commissioned with a specific contract, permissions and acceptance cases. F14–F19 remain future candidates. [Feature priorities](../../requirements/construction-contract-management-prioritized-features.md)
+
+### D09 commercial visibility sign-off
+
+The Commercial Manager documents the proposed access matrix and the Project Owner signs it. Record an explicit yes or no on whether `PROJECT_STAFF` may see original and current values and variation deltas for every contract in an assigned project. For each scoped role, record the allowed commercial fields, any sensitive contract exceptions, and access to related documents, history and reports. Include any approved export and specify whether restricted records may appear in lists or counts. Record the approver, date, policy reference and applicable project scope. Status is **pending**. [BR02](../../requirements/construction-contract-management-business-rules.md#rules)
+
+If the business requires restrictions, agree the affected designs and tests before implementing them. Close the gate only after verification against synthetic fixtures confirms the signed policy. [S12 acceptance](../../design/implementation-slices.md#same-project-commercial-access-acceptance)
