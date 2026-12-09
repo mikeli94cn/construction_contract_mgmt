@@ -3,21 +3,21 @@
 
 **Version 0.3 · Draft for business review**
 
-The internal enterprise tool serves authorized project owner, general contractor, and subcontractor staff. The proposed pilot covers awarded main contracts and includes progress-payment reference and status tracking. Internal approvals route by amount or authority threshold. Variation value changes follow recorded owner or client approval. The proposed pilot uses one operating legal entity across the US, China and Saudi Arabia and runs on Linux with Docker. Rankings are proposed for delivery planning. P0 is a candidate MVP requirement. P1 is conditional and enters the MVP only by explicit decision. P2 is a future candidate.
+The internal enterprise tool serves authorized project owner, general contractor, and subcontractor staff. The proposed pilot covers awarded main contracts and includes progress-payment reference and status tracking. Internal approvals route by amount or authority threshold. Variation value changes follow recorded owner or client approval. Pilot accounts are limited to authorized staff of one operating general contractor. The pilot covers the US, China and Saudi Arabia and runs on Linux with Docker. Rankings are proposed for delivery planning. P0 is a candidate MVP requirement. P1 is conditional and enters the MVP only by explicit decision. P2 is a future candidate.
 
 ### Candidate MVP
 
 | Rank | Feature | Outcome and proposed slice | Dependencies and sign-off |
 |---|---|---|---|
-| P0.1 · F02 | Scoped access and decision history | Confirm participating user groups and approve pilot permissions for each organization before granting cross-organization access. Apply auditing to governed events as each slice is added. | D05/D09/D11. FR03/FR11, NFR01. |
+| P0.1 · F02 | Scoped access and decision history | Verify that only authorized staff of the operating general contractor can use the pilot. Enforce project and role permissions and verify the same-project and different-project cases. Apply auditing to governed events as each slice is added. | D01/D05/D09/D11. FR03/FR11, NFR01. |
 | P0.2 · F01 | Main contract register and search | Register an owner or client agreement, its project and counterparties, and find it by the agreed filters. | F02, D02/D04/D07/D10. FR01/FR02. |
 | P0.3 · F03 | Document versions and signed evidence | Retrieve the signed baseline and each document revision used in review. | F01/F02, D04/D13. FR04. |
-| P0.4 · F04 | Threshold-based baseline review and execution | Demonstrate routes on both sides of a threshold and at the exact boundary, a return and resubmission, and signed evidence retrieval. | F02/F03, D04/D05. FR05/FR06. |
-| P0.5 · F05 | Variation register and commercial effect | Show that recording owner or client approval changes contract value and verify the value reconciles to the signed baseline and approved changes. | F04, D05–D07. FR07. |
-| P0.6 · F06 | Obligations and due dates | Assign a key date and verify outstanding, overdue and completed views. | F01/F02, D04/D08. FR08. |
+| P0.4 · F04 | Threshold-based baseline review and execution | Demonstrate routing below, at and above the threshold under the operating general contractor's matrix, denial of a reviewer without authority for the submission, a return and resubmission, and signed evidence retrieval. | F02/F03, D04/D05. FR05/FR06. |
+| P0.5 · F05 | Variation register and commercial effect | Show that internal approval preserves current value and that an authorized contract administrator recording matching owner or client approval evidence applies the approved delta once. | F04, D05–D07. FR07. |
+| P0.6 · F06 | Obligations and due dates | Require a contract clause or approved instruction reference when creating an obligation. Verify outstanding, overdue and completed views. | F01/F02, D04/D08. FR08. |
 | P0.7 · F10 | Progress-payment references and status | Link external progress-payment references to main contracts and record status updates. | F01/F02, D03. FR13. |
-| P0.8 · F07 | Operational views | Review the authorized contract, variation and obligation lists. Confirm downloadable exports under P1. | F01/F05/F06, D09/D14. FR09. |
-| P0.9 · F08 | Closure and historical retrieval | Close an eligible contract and demonstrate governed closure exceptions and access to history. | F04/F05/F06, D11. FR10. |
+| P0.8 · F07 | Operational views | Review the authorized contract, variation and obligation lists. Register export follows the separate F11 decision. | F01/F05/F06, D09/D14. FR09. |
+| P0.9 · F08 | Closure and historical retrieval | Use tracked payment references to verify when acknowledgement is required. Demonstrate contract closure and access to history. | F04/F05/F06/F10, D11. FR10 and FR13. |
 | P0.10 · F09 | Pilot data and release verification | Reconcile a representative set of contracts, demonstrate recovery, and collect business acceptance evidence. Start data sampling early and finish this slice before launch. | D10–D14. FR12 and approved NFRs. |
 | P0.11 · F20 | Regional profiles and language support | Deliver English, Simplified Chinese and Arabic for all MVP workflows, Arabic right-to-left layout, local formatting and USD/CNY/SAR precision. Begin in the first slice and verify each subsequent slice in all locales. | D04/D07/D13. FR14, NFR09, BR12. |
 
@@ -25,7 +25,7 @@ The internal enterprise tool serves authorized project owner, general contractor
 
 | Priority | Feature | Trigger |
 |---|---|---|
-| P1 · F11 | Register export | A named recipient, approved fields and filters, and a justified pilot use case. D09/D14. |
+| P1 · F11 | Register export | Explicit approval for the release, with a named recipient, approved fields and filters, and a justified use case. Apply FR09 export acceptance criteria when approved. D09/D14. |
 | P1 · F12 | Automated deadline reminders | A confirmed need beyond the due-date view, with delivery channel, calendar, timing and escalation ownership. D04/D08. |
 | P1 · F13 | Bulk import | Pilot volume or time constraints justify an import, with agreed field mapping, duplicate resolution and reconciliation. D10/D13. |
 | P2 · F14 | Progress-payment application, valuation, retention and certification | Business approval of a separate commercial workflow, authority policy and finance boundary. D03/D07. |
