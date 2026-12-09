@@ -14,10 +14,10 @@ Deliver correct, secure, maintainable, extensible and verifiable software. Devel
 
 ## 2. Project overview
 
-- Project name: [PROJECT_NAME]
-- Description: [PROJECT_DESCRIPTION]
-- Business domain: [BUSINESS_DOMAIN]
-- Target users: [TARGET_USERS]
+- Project name: Construction Contract Management
+- Description: Internal enterprise tool for managing construction contracts
+- Business domain: Construction contract management
+- Target users: Authorized project owner, general contractor, and subcontractor staff
 - Current release: [CURRENT_RELEASE]
 - Development phase: [DEVELOPMENT_PHASE]
 - Deployment environment: [DEPLOYMENT_ENVIRONMENT]
@@ -53,7 +53,7 @@ Approved architecture, dependency manifests and verified environment configurati
 | Role ID | Role | Default model | Role instructions |
 |---|---|---|---|
 | CON-01 | Business consultant | ChatGPT | docs/agents/CONSULTANT.md |
-| ARC-01 | Software architect | GPT-6.2 Sol | docs/agents/ARCHITECT.md |
+| ARC-01 | Software architect | GLM 5.4 | docs/agents/ARCHITECT.md |
 | DEV-01 | Senior developer | Claude 5.5 Sonnet | docs/agents/SENIOR_DEVELOPER.md |
 | DEV-02 | General developer | Claude 5.5 Haiku | docs/agents/GENERAL_DEVELOPER.md |
 | QA-01 | Senior QA / Test architect | Gemini 4 Carbon | docs/agents/SENIOR_QA.md |

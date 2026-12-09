@@ -1,15 +1,15 @@
 # Construction Contract Management System
 ## Prioritized feature list
 
-**Version 0.2 · Draft for business review**
+**Version 0.3 · Draft for business review**
 
-The user confirmed the first release serves a general contractor, covers main construction contracts, and includes progress-payment reference and status tracking. Internal approvals route by amount or authority threshold. Variation value changes follow recorded owner or client approval. The MVP serves one legal entity across the US, China and Saudi Arabia and runs on Linux with Docker. Rankings are proposed for delivery planning. P0 is a candidate MVP requirement. P1 is conditional and enters the MVP only by explicit decision. P2 is a future candidate.
+The internal enterprise tool serves authorized project owner, general contractor, and subcontractor staff. The proposed pilot covers awarded main contracts and includes progress-payment reference and status tracking. Internal approvals route by amount or authority threshold. Variation value changes follow recorded owner or client approval. The proposed pilot uses one operating legal entity across the US, China and Saudi Arabia and runs on Linux with Docker. Rankings are proposed for delivery planning. P0 is a candidate MVP requirement. P1 is conditional and enters the MVP only by explicit decision. P2 is a future candidate.
 
 ### Candidate MVP
 
 | Rank | Feature | Outcome and proposed slice | Dependencies and sign-off |
 |---|---|---|---|
-| P0.1 · F02 | Scoped access and decision history | Establish who can see and act on pilot records. Apply auditing to governed events as each slice is added. | D05/D09/D11. FR03/FR11, NFR01. |
+| P0.1 · F02 | Scoped access and decision history | Confirm participating user groups and approve pilot permissions for each organization before granting cross-organization access. Apply auditing to governed events as each slice is added. | D05/D09/D11. FR03/FR11, NFR01. |
 | P0.2 · F01 | Main contract register and search | Register an owner or client agreement, its project and counterparties, and find it by the agreed filters. | F02, D02/D04/D07/D10. FR01/FR02. |
 | P0.3 · F03 | Document versions and signed evidence | Retrieve the signed baseline and each document revision used in review. | F01/F02, D04/D13. FR04. |
 | P0.4 · F04 | Threshold-based baseline review and execution | Demonstrate routes on both sides of a threshold and at the exact boundary, a return and resubmission, and signed evidence retrieval. | F02/F03, D04/D05. FR05/FR06. |

@@ -1,9 +1,9 @@
 # Construction Contract Management System
 ## Software requirements specification
 
-**Version 0.2 · Draft for business review**
+**Version 0.3 · Draft for business review**
 
-The user confirmed a general contractor pilot for main construction contracts, with progress payments limited to reference and status tracking. The user also confirmed threshold-based internal approval routing and recorded owner or client approval as the trigger for variation value changes. The single-entity, three-region, three-language scope and Linux with Docker deployment are confirmed. The detailed behavior and acceptance thresholds below are MVP defaults for review. Decision IDs refer to the PRD, BR IDs to the business rules document, and F IDs to the feature list. In acceptance criteria, approved values refer to the business policy selected at sign-off.
+The internal enterprise tool serves authorized project owner, general contractor, and subcontractor staff. The proposed pilot covers awarded main contracts, with progress payments limited to reference and status tracking. The user also confirmed threshold-based internal approval routing and recorded owner or client approval as the trigger for variation value changes. The proposed pilot uses one operating legal entity. The three regions, three languages and Linux with Docker deployment are confirmed. The detailed behavior and acceptance thresholds below are MVP defaults for review. Decision IDs refer to the PRD, BR IDs to the business rules document, and F IDs to the feature list. In acceptance criteria, approved values refer to the business policy selected at sign-off.
 
 ### Business information and interfaces
 
@@ -18,7 +18,7 @@ The user confirmed a general contractor pilot for main construction contracts, w
 | Progress-payment reference | Main contract link, external reference, current external status, and status-update history. Reference identifies an external application or certificate. Allowed states are Reported submitted, Under review, Certified, Paid and Returned. Status history includes actor, time and supporting source reference. |
 | Decision and audit event | Target record and revision, action, actor, decision or reason where required, and timestamp. Capture before and after values for governed corrections when the policy requires them. |
 
-Staff use the internal browser workspace on Linux with Docker for search, record entry and review. Files and execution evidence may enter through authorized manual upload. External signing, accounting and project systems remain independent in the working MVP. If a live interface is approved, specify its data owner, direction, timing, reconciliation and failure behavior before baselining that interface. See D03, D09, D10 and D12.
+Authorized staff use the internal browser workspace on Linux with Docker for search, record entry and review. D09 requires approval of account provisioning and cross-organization visibility and action rules before shared access is granted. Files and execution evidence may enter through authorized manual upload. External signing, accounting and project systems remain independent in the working MVP. If a live interface is approved, specify its data owner, direction, timing, reconciliation and failure behavior before baselining that interface. See D03, D09, D10 and D12.
 
 ### Functional requirements and acceptance criteria
 
@@ -52,7 +52,7 @@ These targets are candidate release thresholds. D09 and D11–D14 determine the 
 | NFR05 | Usability and accessibility. Pilot users can complete their core work on the approved devices. | Candidate target is at least 4 of 5 representative users completing register, retrieve and assigned review tasks without facilitator intervention. Verify keyboard access, labels and visible focus on pilot paths against the approved accessibility target. |
 | NFR06 | Evidence retention and archiving. Preserve approved records and access history for the agreed period and apply holds where required. | With a test clock, check authorized retrieval of retained items, a disposition-eligible item, and an otherwise eligible item under hold if holds are required. Confirm contract documents and related history follow the same applicable policy. |
 | NFR07 | Operational availability and support. Define the service window, uptime target, maintenance treatment, incident ownership and alerting expectations. | Calculate measured uptime as available minutes divided by agreed monitored service minutes for the pilot window. Target 99% availability during a two-week agreed pilot support window, excluding notified maintenance. Demonstrate that a simulated outage reaches the agreed support owner. |
-| NFR08 | Deployment and integration fit. Run on the chosen Linux host with Docker and named internal staff accounts. | Run the pilot workflow in the selected environment and validate identity, approved file flows, recovery and every mandatory external dependency. Confirm the build can be hosted in the approved data location for the pilot. |
+| NFR08 | Deployment and integration fit. Run on the chosen Linux host with Docker and named enterprise accounts. | Run the pilot workflow in the selected environment and validate identity, approved file flows, recovery and every mandatory external dependency. Confirm the build can be hosted in the approved data location for the pilot. |
 | NFR09 | Support current stable Chrome and Edge desktop browsers in all three locales. Accept PDF attachments up to 25 MB per file in the MVP. | Complete core journeys on both browsers in all three locales. Accept a valid file at the limit and reject an oversized or invalid-format file with no partial record or evidence. |
 
 The proposed release gate is a signed business decision record, passed acceptance tests for all approved MVP requirements, reconciled pilot data, and a recorded business-owner decision on any outstanding defects and pilot metrics.

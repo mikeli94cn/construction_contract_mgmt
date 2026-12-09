@@ -1,9 +1,9 @@
 # Construction Contract Management System
 ## Business rules and workflows
 
-**Version 0.2 · Draft for business review**
+**Version 0.3 · Draft for business review**
 
-The confirmed first release serves a general contractor managing its main construction contracts. Progress payments are represented by status and reference. The user confirmed amount- or authority-threshold routing for internal approvals and recorded owner or client approval as the trigger for variation value changes. MVP defaults implement the confirmed scope with one legal entity and project-scoped internal access. Actual authority assignments, applicable contract conditions and retention schedules are production inputs. Decision IDs refer to the PRD.
+The internal enterprise tool serves authorized project owner, general contractor, and subcontractor staff. The proposed pilot focuses on awarded main contracts. Progress payments are represented by status and reference. The user confirmed amount- or authority-threshold routing for internal approvals and recorded owner or client approval as the trigger for variation value changes. The proposed pilot uses one operating legal entity and scoped enterprise access. Actual authority assignments, applicable contract conditions and retention schedules are production inputs. Decision IDs refer to the PRD.
 
 ### Rules
 
@@ -24,7 +24,7 @@ The confirmed first release serves a general contractor managing its main constr
 
 ### MVP authority matrix
 
-Business actions require project scope. A check mark grants the proposed role permission. The approver column includes distinct authority assignments. The Commercial Manager administers business exceptions within those grants.
+Business actions require project scope. The candidate matrix describes job roles. Approve role assignments, contract visibility and commercial data access for each participating organization under D09 before granting cross-organization access. A check mark grants the proposed role permission. The approver column includes distinct authority assignments. The Commercial Manager administers business exceptions within those grants.
 
 | Action | Contract admin | Project staff | Approver | Finance | Auditor | System admin |
 |---|---|---|---|---|---|---|

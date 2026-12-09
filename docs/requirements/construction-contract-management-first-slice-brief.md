@@ -1,7 +1,7 @@
 # Construction Contract Management
 ## First slice for architect review
 
-Use the v0.2 requirements package for a first runnable demonstration of the main contract register. The architecture brief is ready for review. Record business approval of the baseline before treating it as signed off.
+Use the v0.3 requirements draft to design a first runnable demonstration of the main contract register. The internal enterprise tool serves authorized project owner, general contractor, and subcontractor staff. Confirm pilot participants and access rules separately from this synthetic demonstration. Record business approval of the baseline before treating it as signed off.
 
 ### Demonstration goal
 
@@ -32,7 +32,7 @@ Document upload, signing and execution, approval decisions, variations, obligati
 
 | Stage | Inputs |
 |---|---|
-| Architecture and first demonstration | The architect selects the technical design and records it for review. Use the v0.2 scope and synthetic project, user and contract data. |
+| Architecture and first demonstration | The architect selects the technical design and records it for review. Use the v0.3 requirements and synthetic project, user and contract data. |
 | Before live approval routing | The business supplies actual currency-specific authority thresholds, named approvers, and contract-specific approval evidence. |
 | Before a real-data pilot | The responsible owners approve user assignments, sample contracts, hosting and backup arrangements, and applicable evidence retention and regional data-handling policies. |
 
@@ -40,7 +40,7 @@ The architect should return the proposed technical design, the first-slice bound
 
 ### Requirements baseline
 
-- [construction-contract-management-prd.md](https://chatgpt.com/library?file_id=libfile_4de5f6424bf48191a2ba597b8e6c13af&account_id=personal)
-- [construction-contract-management-srs.md](https://chatgpt.com/library?file_id=libfile_1a163d4360ec819182bae911f55e5b26&account_id=personal)
-- [construction-contract-management-business-rules.md](https://chatgpt.com/library?file_id=libfile_418aa8155ff08191835bc49fe93255c5&account_id=personal)
-- [construction-contract-management-prioritized-features.md](https://chatgpt.com/library?file_id=libfile_646aaecc380c8191a1801e8de7e591b5&account_id=personal)
+- [construction-contract-management-prd.md](construction-contract-management-prd.md)
+- [construction-contract-management-srs.md](construction-contract-management-srs.md)
+- [construction-contract-management-business-rules.md](construction-contract-management-business-rules.md)
+- [construction-contract-management-prioritized-features.md](construction-contract-management-prioritized-features.md)

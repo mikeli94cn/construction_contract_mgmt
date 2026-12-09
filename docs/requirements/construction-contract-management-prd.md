@@ -1,16 +1,16 @@
 # Construction Contract Management System
 ## Product requirements document
 
-**Version 0.2 · Draft for business review · December 4, 2026**
+**Version 0.3 · Draft for business review · December 8, 2026**
 
-The proposed product gives a general contractor a controlled record of its main contracts with owners or clients, signed documents, contractual changes, key dates, and progress-payment references and statuses. This draft is for business validation. Once approved, the four documents form the requirements baseline for the software architect.
+The internal enterprise tool serves authorized project owner, general contractor, and subcontractor staff. It provides controlled access to construction contract records, signed documents, contractual changes, key dates, and progress-payment references and statuses. This draft is for business validation. Once approved, the four documents form the requirements baseline for the software architect.
 
 ### Evidence and decision status
 
 | Status | Meaning |
 |---|---|
-| Confirmed | First operating organization is a general contractor. First release covers main construction contracts. Progress payments are limited to reference and status tracking. MVP internal approvals route by amount or authority threshold. A variation affects current contract value after owner or client approval is recorded. Operations cover one general-contractor legal entity, with projects in the United States, China and Saudi Arabia. The UI supports English, Simplified Chinese and Arabic. Deployment is Linux with Docker. |
-| MVP defaults | The user delegated workflow design to industry-informed judgment. D01–D14 record the proposed defaults for architect estimation and review. |
+| Confirmed | The product serves project owner, general contractor, and subcontractor staff in a controlled enterprise workspace. Progress payments are limited to reference and status tracking. MVP internal approvals route by amount or authority threshold. A variation affects current contract value after owner or client approval is recorded. Project regions include the United States, China and Saudi Arabia. The UI supports English, Simplified Chinese and Arabic. Deployment is Linux with Docker. |
+| MVP defaults | The existing single-entity pilot for awarded main contracts is the starting proposal. Confirm which user groups participate in the pilot and which contract types each group needs. D01–D14 record the proposed defaults for architect estimation and review. |
 | Production inputs | The business owner supplies the named approvers and thresholds, contract-specific authority and deadlines, and applicable data-handling and retention policy before live use. |
 
 ### Target users and business objectives
@@ -24,7 +24,7 @@ The proposed product gives a general contractor a controlled record of its main 
 | Management or auditor | Understand portfolio status and reconstruct who reviewed, approved, or corrected a record. |
 | System administrator | Manage user access and maintain agreed reference data. |
 
-The first user organization is a general contractor. The proposed business process owner is the Head of Contracts or Commercial Manager. That role owns the workflow, register quality and business acceptance. The finance lead owns verification of payment statuses. An executive sponsor approves the authority matrix, and IT operates the service. One person may hold multiple roles subject to separation of duties. Name the actual people before the pilot. Counterparties appear as records. MVP user access is internal.
+The proposed business process owner is the Head of Contracts or Commercial Manager. That role owns the workflow, register quality and business acceptance. The finance lead owns verification of payment statuses. An executive sponsor approves the authority matrix, and IT operates the service. One person may hold multiple roles subject to separation of duties. Name the actual people before the pilot. Contracting organizations are recorded as parties to agreements. Staff access requires a named enterprise account and an explicit assignment under D09.
 
 | Objective | Proposed pilot measure | Proposed success threshold |
 |---|---|---|
@@ -56,30 +56,30 @@ Targets and sample sizes are proposals. If the pilot population is smaller than 
 | China | Simplified Chinese (China), zh-CN | CNY | Asia/Shanghai |
 | Saudi Arabia | Arabic (Saudi Arabia), ar-SA, right-to-left layout | SAR | Asia/Riyadh |
 
-Users can choose any supported UI language independently of project region. Record governing jurisdiction separately from region, including state or province where relevant. Capture the governing contract form, signed document language and actual contractual currency. Use Gregorian calendar dates for the MVP interface and reporting. Preserve the original text and files, including any dates or wording in a different calendar or language. One legal entity may have projects in all three regions. D04 governs readiness for each live deployment.
+Users can choose any supported UI language independently of project region. Record governing jurisdiction separately from region, including state or province where relevant. Capture the governing contract form, signed document language and actual contractual currency. Use Gregorian calendar dates for the MVP interface and reporting. Preserve the original text and files, including any dates or wording in a different calendar or language. The proposed pilot uses one operating legal entity and may include projects in all three regions. D04 governs readiness for each live deployment.
 
 ### Decisions and MVP defaults
 
 | ID | Decision or MVP default | Production input or verification |
 |---|---|---|
-| D01 | Confirmed one general-contractor legal entity. Commercial Manager or Head of Contracts owns the business process and acceptance. | Name process owner, executive sponsor, finance lead and IT support owner. |
-| D02 | Confirmed main contracts. Use fixed-price lump sum in MVP. Begin at award or verified signed registration. | Validate against sample agreements. Unit-rate remeasurement, cost-plus, and time and materials move to later releases. |
+| D01 | Proposed single-entity pilot. Confirm the operating entity and participating user groups. Commercial Manager or Head of Contracts owns the business process and acceptance. | Name process owner, executive sponsor, finance lead and IT support owner. |
+| D02 | Awarded main contracts are the proposed initial contract scope. Use fixed-price lump sum in MVP. Begin at award or verified signed registration. | Validate against sample agreements. Unit-rate remeasurement, cost-plus, and time and materials move to later releases. |
 | D03 | Confirmed tracking only. Use the external application or certificate reference, source, and status. Finance maintains Reported submitted, Under review, Certified, Paid or Returned, as evidenced by the source. | Provide sample references. Use owner or certifier evidence for certification and the finance record for Paid. |
 | D04 | Confirmed US, China and Saudi Arabia with English, Simplified Chinese and Arabic. Record applicable form, language, jurisdiction, governing document and project time zone. | The responsible owner validates real contracts, notice duties, data handling, hosting, and operating requirements before live regional use. Contract-form examples inform discovery. |
 | D05 | Confirmed threshold routing. Use two authority tiers scoped by record type and currency, with one independent approver per submission. Route exact threshold to the lower tier. | Executive sponsor approves actual thresholds, authorities and replacements. Unconfigured routes stay blocked. |
 | D06 | Confirmed value trigger is recorded owner or client approval. Default evidence is the signed change order or another document accepted under the governing agreement. | Contract administrator records evidence after internal review. Confirm authority and required signatures from the agreement. Use the approved delta and preserve approval and recording dates. |
 | D07 | One contract currency per record from USD, CNY or SAR. Record the signed value and its explicit inclusive or exclusive tax basis. Use the same basis for all variations. | No tax calculation or FX conversion in MVP. Validate representative baseline and variation values per currency. |
 | D08 | Record explicit due dates from the signed agreement with owner and source clause. Use project-local calendar dates and an overdue view. | Commercial team validates clauses, holiday adjustments and extensions before entry. Automated reminders are later. |
-| D09 | Internal named users, project-scoped access, separated system administration and business authority, with auditor access to assigned projects. | Commercial Manager assigns project access and reviews exports and any cross-project access. |
+| D09 | Named enterprise users, scoped access, separate system administration and business authority, and auditor access to assigned projects. | Approve account provisioning, project and contract visibility, commercial data sharing, and permitted actions for each participating organization before granting cross-organization access. |
 | D10 | Start with verified manual entry and original documents. Assign stable identity and require a unique contract reference per project. | Reconcile every pilot source row. Resolve duplicates explicitly with the commercial team. |
 | D11 | Commercial Manager closes after unresolved variations and open obligations are resolved. Open payment references remain visible and must be acknowledged at closure. | Manager records reason to reopen. Keep signed evidence, audit and holds under business policy. No automatic disposal in MVP. |
-| D12 | Confirmed Linux with Docker. Use a small internal browser deployment with named staff accounts and manual evidence exchange. | IT chooses Linux host, access route, DNS, storage and backup environment. External integrations and federated identity are later. |
+| D12 | Confirmed Linux with Docker. Use a small internal browser deployment with named enterprise accounts and manual evidence exchange. | IT chooses Linux host, access route, DNS, storage and backup environment. External integrations and federated identity are later. |
 | D13 | Small pilot with 1,000 contracts, 10 concurrent active users and PDF documents up to 25 MB each as design targets. | Check browser coverage, p95 response, backup and recovery targets in the SRS. Validate against representative files. |
 | D14 | MVP reports are a scoped contract register, variation log, overdue obligation list and progress-payment status view. Exports are later unless needed for the pilot. | Commercial Manager signs off on representative pilot evidence and confirms accurate totals grouped by currency. |
 
 ### Approval and architect handoff
 
-Use the documented defaults to estimate and design v0.2. Before production, the Commercial Manager and executive sponsor supply the signed authority matrix and representative contracts, and the responsible legal and operations owners confirm data handling, storage location and retention for the live rollout. Review the four documents as a package and record sign-off and any deferred decision under its ID. Validate a representative contract, variation, obligation and payment reference in each regional profile.
+Use v0.3 as the requirements draft for ARC-01 (GLM 5.4). Confirm pilot participants, contract scope and cross-organization access rules before baselining the design. Before production, the Commercial Manager and executive sponsor supply the signed authority matrix and representative contracts, and the responsible legal and operations owners confirm data handling, storage location and retention for the live rollout. Review the four documents as a package and record sign-off and any deferred decision under its ID. Validate a representative contract, variation, obligation and payment reference in each regional profile.
 
 ### References for the defaults
 
